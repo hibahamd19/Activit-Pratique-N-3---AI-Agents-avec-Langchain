@@ -1,0 +1,16 @@
+Python Code:
+list1 = [6,5,8,3,2]
+list2 = [65,15,8,13,2]
+list1.sort()
+list2.sort()
+sum1 = sum(list1)
+sum2 = sum(list2)
+result = sum1 + sum2
+print('Sorted list1:', list1)
+print('Sorted list2:', list2)
+print('Sum of sorted lists:', result)
+
+Execution Result:
+Sorted list1: [2, 3, 5, 6, 8]
+Sorted list2: [2, 8, 13, 15, 65]
+Sum of sorted lists: 127
